@@ -19,3 +19,10 @@ other repositories, so the trust boundary is important.
 - For changes, use a branch and pull request; main requires existing CI.
 - Verify workflow syntax with actionlint and run the fixture commands from
   CONTRIBUTING.md. Run offline probe tests before network-dependent checks.
+
+## Maintainer instruction check
+
+On the maintainer workspace, run `repo-instruction-audit --repo .` after
+changing agent instructions or documentation routing. This local helper is not
+a prerequisite for outside contributors; the checks above remain available from
+a normal clone.
